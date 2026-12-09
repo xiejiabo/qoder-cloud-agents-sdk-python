@@ -5,8 +5,6 @@ existing `0.1.0` release; earlier development prereleases are not listed.
 
 ## [Unreleased]
 
-## [0.17.0]
-
 ### Added
 
 - Add optional Managed `sessions.events.send(busy_mode="reject" | "steer")` in synchronous and asynchronous clients. Omit it for the service's `reject` default (HTTP 409 during an active Turn); `steer` (Beta) appends a user message without cancelling the Turn. Respond to pending tool confirmation or custom tool results first.
@@ -16,7 +14,7 @@ existing `0.1.0` release; earlier development prereleases are not listed.
 ### Fixed
 
 - Make Forward `ManagedToolConfigParam.enabled_tools` optional so the documented empty-object clearing form is typed correctly. Template updates replace the whole baseline; `None`, `{}`, or `enabled_tools=[]` clears the managed capabilities.
-- Document Managed SA Key direct access with the existing `auth_mode="sa", access_token=sa_key` configuration. Add synchronous/asynchronous `--managed-direct` SA Key examples; the default still exchanges and caches a shared SAT for Forward and Managed. Forward business APIs require PAT or SAT.
+- Add synchronous/asynchronous `--managed-direct` SA Key examples using the existing `auth_mode="sa", access_token=sa_key` configuration. The default still exchanges and caches a shared SAT for Forward and Managed. Forward business APIs require PAT or SAT.
 
 ### Breaking changes
 
